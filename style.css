@@ -1,0 +1,393 @@
+
+    .hira{
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .uiux{
+        color: grey;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .project-revenue{
+        display: inline-block;
+        text-align: center;
+        background: #f4978e;
+        width:15%;
+        border-radius: 10px;
+    }
+
+    .number{
+        color: black;
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    .project{
+        color: grey;
+        font-size: 14px;
+        display: inline-block;
+        padding-right: 30px;
+    }
+
+    .revenue{
+        color: grey;
+        font-size: 14px;
+        display: inline-block;
+    }
+
+    .dollar-revenue{
+        background-color: #f4978e;
+        padding: 20px;
+        width: 15%;
+        border-radius: 10px;
+    }
+
+    .fa-sack-dollar{
+        font-size: 40px;
+        padding-right: 25px;
+    }
+
+    .amount{
+        font-size: 16px;
+        font-weight: bold;
+        color: black;
+    }
+
+    .tota-revenue{
+        color: grey;  
+    }
+
+    .fa-user{
+        font-size: 40px;
+        padding-top: 10px;
+        padding-right: 25px;
+    }
+
+    .client{
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .join{
+        color: grey;
+        font-size: 14px;
+        padding-left: 50px;
+    }
+
+    .client-join{
+        background-color: #f4978e;
+        width: 20%;
+        border-radius: 10px;
+        padding: 20px 15px 20px 15px;
+    }
+
+    .fa-folder{
+        color: black;
+        font-size: 30px;
+        padding-right: 10px;
+    }
+
+    .dashboard{
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .list{
+        color: grey;
+    }
+
+    .fa-envelope{
+        font-size: 12px;
+        padding-right: 15px;
+    }
+
+    .fa-calendar-days{
+        font-size: 12px;
+        padding-right: 15px;
+    }
+
+    .fa-align-left{
+        font-size: 12px;
+        padding-right: 15px;
+    }
+
+    .fa-chart-bar{
+        font-size: 12px;
+        padding-right: 15px;
+    }
+
+    .dashboard-list{
+        background-color: #f4978e;
+        padding: 15px;
+        width: 10%;
+        border-radius: 10px;
+    }
+
+    .travel{
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .mobile{
+        font-size: 14px;
+        color: grey;
+        padding-bottom: 30px;
+    }
+
+    .tour{
+        color: white;
+        border-radius: 10px;
+        padding-left:10px; 
+        padding-right: 10px;
+        background-color: blue;
+        border: 1px solid black;
+        margin-right: 8px;
+    }
+
+    .trip{
+        border-radius: 10px;
+        padding-left:12px; 
+        padding-right: 12px;
+        border: 1px solid black;
+    }
+
+    .trans{
+        border-radius: 10px;
+        padding-left:16px; 
+        padding-right: 16px;
+        border: 1px solid black;
+        margin-top: 8px;
+    }
+
+    .ttt{
+        display: inline-block;
+        padding-left: 12px;
+    }
+
+    .travel-tour{
+        width: 12%;
+        background-color: #f4978e;
+        padding: 10px;
+        border-radius: 30px;
+        display: inline-block;
+    }
+
+    .mo-tour{
+        border-radius: 10px;
+        padding-left:10px; 
+        padding-right: 10px;
+        border: 1px solid black;
+        margin-right: 8px
+        
+    }
+
+    .mo-trip{
+        color: white;
+        border-radius: 10px;
+        padding-left:12px; 
+        padding-right: 12px;
+        border: 1px solid black;
+        background-color: blue;
+    }
+
+    .mo-trans{
+        border-radius: 10px;
+        padding-left:16px; 
+        padding-right: 16px;
+        border: 1px solid black;
+        margin-top: 8px;
+    }
+
+    .mobile-travel{
+         width: 12%;
+        background-color: #f4978e;
+        padding: 10px;
+        border-radius: 30px;
+    }
+
+    .transaction{
+        font-size: 26px;
+        font-weight: bold;
+    }
+
+    .hi{
+        color: grey;
+        font-weight: bold;
+    }
+
+    .balance{
+        font-weight: bold;
+        font-size: 22px;
+    }
+
+    .available{
+        color: grey;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .fa-circle-arrow-right{
+        font-size: 50px;
+    }
+
+    .send{
+        padding: 6px 22px 6px 22px;
+        border-radius: 12px;
+        background-color: blue;
+        border: none;
+        display: inline-block;
+        margin-left: 450px;
+    }
+
+    .available-bal{
+        background-color: #f4978e;
+        width: 40%;
+        border-radius: 18px;
+        padding-left: 40px;
+        padding-top: 15px;
+        padding-bottom: 25px;
+    }
+
+    .go-pro{
+        color: white;
+        font-weight: bold;
+        font-size: 24px;
+    }
+
+    .upgrade{
+        color: white;
+
+    }
+
+    .start{
+        padding: 15px;
+        border-bottom-right-radius: 20px;
+        border-top-left-radius: 20px;
+        border-bottom-left-radius: 20px;
+        border: none;
+        color:#000068;
+        font-weight: 600;
+        margin-left: 150px;
+    }
+
+    .pro{
+        background-color: #1c1c84;
+        width: 20%;
+        padding-left: 35px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        border-radius: 25px;
+    }
+
+    .free{
+        font-size: 30px;
+        font-weight: bold;
+        padding-right: 55px;
+    }
+
+    .fa-toggle-off{
+        font-size: 20px;
+        color: blueviolet;
+    }
+
+    .circle-tw{
+        font-size: 20px;
+        font-weight: 700;
+        border: 1px solid black;
+        text-align: center;
+        width: 65px;
+        height: 65px;
+        border-radius: 20px;
+        padding-top: 10px;
+        background-color: aqua;
+    }
+
+    .circle{
+        font-size: 20px;
+        font-weight: 700;
+        border: 1px solid black;
+        text-align: center;
+        width: 65px;
+        height: 65px;
+        border-radius: 20px;
+        padding-top: 10px;
+    }
+
+    .month{
+        color: grey;
+        font-weight: 100;
+    }
+
+    .calendar{
+        width: 50%;
+        padding-top: 70px;
+        display: grid;
+        gap: 1.5rem;
+        grid-auto-columns: 10%;
+        grid-template-columns: repeat(3,10%);
+    }
+
+    .free-slots{
+        display: grid;
+    }
+
+    .project-deet{
+        color: grey;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    .hirar{
+        color: #000068;
+        font-size: 26px;
+        font-weight: bold;
+    }
+
+    .design{
+        color: grey;
+        font-size: 16px;
+    }
+
+    .progress{
+        font-weight: bold;
+        font-size: 14px;
+    }
+
+    .deets{
+        background-color: aqua;
+        padding: 20px;
+        width: 15%;
+        border-radius: 30px;
+    }
+
+    .three{
+        color: grey;
+        font-size: 16px;
+        padding-top: 80px;
+    }
+
+    .remaining-deet{
+        background-color: aqua;
+        width: 15%;
+        border-radius: 30px;
+        padding: 20px;
+    }
+
+    .grid-col-span-2{
+        grid-column: span 2;
+    }
+
+    
+    .grid-row-span-2{
+        grid-row: span 2;
+    }
+
+    .hira-grid{
+        display: grid;
+        gap: 15px;
+        grid-auto-columns: 1fr;
+        grid-template-columns: repeat(4, 1fr);
+    }
+        
